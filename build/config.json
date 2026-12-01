@@ -1,0 +1,14 @@
+{
+"config": {
+"name": "SearchEngine",
+"version": "1.0",
+"max_responses": 5
+},
+"files": [
+"D:/SearchEngine/resources/file001.txt",
+"D:/SearchEngine/resources/file002.txt",
+"D:/SearchEngine/resources/file003.txt",
+"D:/SearchEngine/resources/file004.txt",
+"D:/SearchEngine/resources/file005.txt"
+]
+}

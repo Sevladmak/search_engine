@@ -1,0 +1,1 @@
+-IG:/SearchEngine/nlohmann_json/include -isystem "G:/SearchEngine/build/_deps/googletest-src/googletest/include" -isystem "G:/SearchEngine/build/_deps/googletest-src/googletest"

@@ -1,0 +1,50 @@
+[
+{
+  "directory": "G:/SearchEngine/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/SearchEngine.dir/includes_CXX.rsp -g -o CMakeFiles\\SearchEngine.dir\\Search_engine.cpp.obj -c G:\\SearchEngine\\Search_engine.cpp",
+  "file": "G:/SearchEngine/Search_engine.cpp",
+  "output": "CMakeFiles/SearchEngine.dir/Search_engine.cpp.obj"
+},
+{
+  "directory": "G:/SearchEngine/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/SearchEngine.dir/includes_CXX.rsp -g -o CMakeFiles\\SearchEngine.dir\\Converter_json.cpp.obj -c G:\\SearchEngine\\Converter_json.cpp",
+  "file": "G:/SearchEngine/Converter_json.cpp",
+  "output": "CMakeFiles/SearchEngine.dir/Converter_json.cpp.obj"
+},
+{
+  "directory": "G:/SearchEngine/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/SearchEngine.dir/includes_CXX.rsp -g -o CMakeFiles\\SearchEngine.dir\\Inverted_index.cpp.obj -c G:\\SearchEngine\\Inverted_index.cpp",
+  "file": "G:/SearchEngine/Inverted_index.cpp",
+  "output": "CMakeFiles/SearchEngine.dir/Inverted_index.cpp.obj"
+},
+{
+  "directory": "G:/SearchEngine/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/SearchEngine.dir/includes_CXX.rsp -g -o CMakeFiles\\SearchEngine.dir\\Search_server.cpp.obj -c G:\\SearchEngine\\Search_server.cpp",
+  "file": "G:/SearchEngine/Search_server.cpp",
+  "output": "CMakeFiles/SearchEngine.dir/Search_server.cpp.obj"
+},
+{
+  "directory": "G:/SearchEngine/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c G:\\SearchEngine\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "G:/SearchEngine/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "G:/SearchEngine/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c G:\\SearchEngine\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "G:/SearchEngine/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "G:/SearchEngine/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c G:\\SearchEngine\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "G:/SearchEngine/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "G:/SearchEngine/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c G:\\SearchEngine\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "G:/SearchEngine/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

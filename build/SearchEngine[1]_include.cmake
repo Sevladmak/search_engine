@@ -1,0 +1,5 @@
+if(EXISTS "G:/SearchEngine/build/SearchEngine[1]_tests.cmake")
+  include("G:/SearchEngine/build/SearchEngine[1]_tests.cmake")
+else()
+  add_test(SearchEngine_NOT_BUILT SearchEngine_NOT_BUILT)
+endif()
